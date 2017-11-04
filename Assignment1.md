@@ -5,10 +5,9 @@ Create Android application with following web pages:
 
 Sign In
 
-Sign Up
-
 [[https://github.com/saijyothi9/Mobile-App-Developemet/blob/master/Lab1/Documentation/Login.JPG]]
 
+Sign Up
 [[https://github.com/saijyothi9/Mobile-App-Developemet/blob/master/Lab1/Documentation/signup.jpg]]
 
 2) On clicking on Sign In button user should provide authentication details in two ways:
