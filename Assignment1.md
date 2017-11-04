@@ -19,7 +19,7 @@ Create Android application with following web pages:
 
 [[https://github.com/saijyothi9/Mobile-App-Developemet/blob/master/Lab1/Documentation/facebook_Login.jpg]]
 
-[[https://github.com/saijyothi9/Mobile-App-Developemet/blob/master/Lab1/Documentation/facebook_Login1.jpg]]
+[[https://github.com/saijyothi9/Mobile-App-Developemet/blob/master/Lab1/Documentation/facebook-login1.png]]
 
 Implement Forget Password Feature
 
