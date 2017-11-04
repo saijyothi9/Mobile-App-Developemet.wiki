@@ -5,10 +5,9 @@ Create Android application with following web pages:
 
 Sign In
 
-[[https://github.com/saijyothi9/Mobile-App-Developemet/blob/master/Lab1/Documentation/Login.JPG]]
-
 Sign Up
-[[https://github.com/saijyothi9/Mobile-App-Developemet/blob/master/Lab1/Documentation/signup.jpg]]
+
+[[https://github.com/saijyothi9/Mobile-App-Developemet/blob/master/Lab1/Documentation/Login.JPG]]
 
 2) On clicking on Sign In button user should provide authentication details in two ways:
 
@@ -20,6 +19,8 @@ Create Android application with following web pages:
 
 [[https://github.com/saijyothi9/Mobile-App-Developemet/blob/master/Lab1/Documentation/facebook_Login.jpg]]
 
+[[https://github.com/saijyothi9/Mobile-App-Developemet/blob/master/Lab1/Documentation/facebook_Login1.jpg]]
+
 Implement Forget Password Feature
 
 [[https://github.com/saijyothi9/Mobile-App-Developemet/blob/master/Lab1/Documentation/forget_Login.jpg]]
@@ -28,7 +29,10 @@ Create Android application with following web pages:
 
 Should have a form to take basic information from the user.
 
+[[https://github.com/saijyothi9/Mobile-App-Developemet/blob/master/Lab1/Documentation/signup.jpg]]
+
 Takes the user to IndexPage
+
 
 4) IndexPage
 
