@@ -25,9 +25,10 @@ Once the user successful login to the app it will redirect you to news applicati
 
 User can also search for the topic on what topic he want to read by click on search option.
 
+[[https://github.com/saijyothi9/Mobile-App-Developemet/blob/master/Lab2/screenshots/66.JPG]]
+
 [[https://github.com/saijyothi9/Mobile-App-Developemet/blob/master/Lab2/screenshots/55.JPG]]
 
-[[https://github.com/saijyothi9/Mobile-App-Developemet/blob/master/Lab2/screenshots/66.JPG]]
 
 
 ### 4.One of the activities should work as a book recommender app which provides a list of books on the given topic. Get familiar with Google Books API from this link.
