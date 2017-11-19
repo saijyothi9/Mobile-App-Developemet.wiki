@@ -10,6 +10,9 @@ Here is the login and registration page of my application.Once user click on log
 
 Here the screenshots of Login and registration page
 
+[[https://github.com/saijyothi9/Mobile-App-Developemet/blob/master/Lab1/Documentation/Login.JPG]]
+
+[[https://github.com/saijyothi9/Mobile-App-Developemet/blob/master/Lab1/Documentation/facebook-login1.png]]
   
 2.The layouts and views used should have variation from one activity to another. Make sure to use Linear, Relative layouts as well as list and grid views appropriately
 
@@ -21,6 +24,12 @@ Once the user successful login to the app it will redirect you to news applicati
 User can also search for the topic on what topic he want to read by click on search option.
 
 
-4.One of the activities should work as a book recommender app which provides a list of books on the given topic. Get familiar with Google Books API from this link
+4.One of the activities should work as a book recommender app which provides a list of books on the given topic. Get familiar with Google Books API from this link.
+
+[[https://github.com/saijyothi9/Mobile-App-Developemet/blob/master/Lab2/screenshots/2.jpeg]]
+
+[[https://github.com/saijyothi9/Mobile-App-Developemet/blob/master/Lab2/screenshots/4.jpeg]]
+
+[[https://github.com/saijyothi9/Mobile-App-Developemet/blob/master/Lab2/screenshots/5.jpeg]]
 
   
