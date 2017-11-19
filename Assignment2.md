@@ -26,10 +26,9 @@ User can also search for the topic on what topic he want to read by click on sea
 
 4.One of the activities should work as a book recommender app which provides a list of books on the given topic. Get familiar with Google Books API from this link.
 
-[[https://github.com/saijyothi9/Mobile-App-Developemet/blob/master/Lab2/screenshots/2.jpeg]]
+[[https://github.com/saijyothi9/Mobile-App-Developemet/blob/master/Lab2/screenshots/2.JPG]]
 
-[[https://github.com/saijyothi9/Mobile-App-Developemet/blob/master/Lab2/screenshots/3.jpeg]]
+[[https://github.com/saijyothi9/Mobile-App-Developemet/blob/master/Lab2/screenshots/3.JPG]]
 
-[[https://github.com/saijyothi9/Mobile-App-Developemet/blob/master/Lab2/screenshots/5.jpeg]]
-
+[[https://github.com/saijyothi9/Mobile-App-Developemet/blob/master/Lab2/screenshots/4.JPG]]
   
