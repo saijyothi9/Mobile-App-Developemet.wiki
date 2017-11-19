@@ -29,6 +29,4 @@ User can also search for the topic on what topic he want to read by click on sea
 [[https://github.com/saijyothi9/Mobile-App-Developemet/blob/master/Lab2/screenshots/2.JPG]]
 
 [[https://github.com/saijyothi9/Mobile-App-Developemet/blob/master/Lab2/screenshots/3.JPG]]
-
-[[https://github.com/saijyothi9/Mobile-App-Developemet/blob/master/Lab2/screenshots/4.JPG]]
   
