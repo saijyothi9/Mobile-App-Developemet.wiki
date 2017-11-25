@@ -2,8 +2,6 @@
 
 ## 1.Use the features such as login, signup and social login that you built for the first lab and add the features given in the following steps to it.
 
-Here is the login and registration page of my application.Once user click on login page and giving the credential it will navigate to home page of NEWS or else if the account of user is not exit then firstly he has to register through the app and then login to read the latest news.
-
 Here the screenshots of Login and registration page
 
 [[https://github.com/saijyothi9/Mobile-App-Developemet/blob/master/Lab1/Documentation/Login.JPG]] 
@@ -12,7 +10,11 @@ Here the screenshots of Login and registration page
   
 ### 2.The layouts and views used should have variation from one activity to another. Make sure to use Linear, Relative layouts as well as list and grid views appropriately
 
-Once the user successful login to the app it will redirect you to news application where user find the news in grid view and user need to select what he want to ready.I have used the API which will show you the BBC news .Here is the screenshots for news app UI.
+After user successful login, application will redirect you to BBC news application. In that application, user find the news in grid view of different topics. For this, I have used BBC News related API. 
+
+
+Here is the screenshots for BBC news app:
+
 [[https://github.com/saijyothi9/Mobile-App-Developemet/blob/master/Lab2/screenshots/11.JPG]]
 
 [[https://github.com/saijyothi9/Mobile-App-Developemet/blob/master/Lab2/screenshots/22.JPG]]
@@ -23,7 +25,7 @@ Once the user successful login to the app it will redirect you to news applicati
     
 ### 3.Dedicate an activity to display latest news on a given topic using any API you want. This will be a good place to start if you want to use The Guardian API.
 
-User can also search for the topic on what topic he want to read by click on search option.
+We can also search the user wanted topic by using the search option.
 
 [[https://github.com/saijyothi9/Mobile-App-Developemet/blob/master/Lab2/screenshots/66.JPG]]
 
