@@ -6,7 +6,7 @@ Here the screenshots of Login and registration page
 
 [[https://github.com/saijyothi9/Mobile-App-Developemet/blob/master/Lab1/Documentation/Login.JPG]] 
 
-[[https://github.com/saijyothi9/Mobile-App-Developemet/blob/master/Lab1/Documentation/facebook-login1.png]]
+[[https://github.com/saijyothi9/Mobile-App-Developemet/blob/master/Lab1/Documentation/signup.jpg]]
   
 ### 2.The layouts and views used should have variation from one activity to another. Make sure to use Linear, Relative layouts as well as list and grid views appropriately
 
