@@ -8,6 +8,6 @@
 
 [[https://github.com/saijyothi9/Mobile-App-Developemet/blob/master/Inclass/Documentation/1.JPG]]
 
-[[https://github.com/saijyothi9/Mobile-App-Developemet/blob/master/Inclass/Documentation/2.JPG]]
+[[https://github.com/saijyothi9/Mobile-App-Developemet/blob/master/Inclass/Documentation/2.png]]
 
-[[https://github.com/saijyothi9/Mobile-App-Developemet/blob/master/Inclass/Documentation/3.JPG]]
+[[https://github.com/saijyothi9/Mobile-App-Developemet/blob/master/Inclass/Documentation/3.png]]
